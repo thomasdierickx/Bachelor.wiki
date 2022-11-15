@@ -1,3 +1,0 @@
-# Samsonite
-## Bachelor Thesis
-
