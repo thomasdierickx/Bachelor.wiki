@@ -1,4 +1,4 @@
-# A brief call with Samsonite
+# A brief call with Samsonite - Week 1
 Contacting Samsonite for more information about the iconic ibon
 
 ![meeting](https://user-images.githubusercontent.com/71765757/201888204-9333d455-a21e-47cc-8a40-624331568dcf.jpeg)
