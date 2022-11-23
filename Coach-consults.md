@@ -42,3 +42,26 @@ Deze groep is constant bezig en loopt hier vaak gewoon voorbij. Deze groep is st
 ## Development
 - Waarom een web app en geen VR
 - Doe onderzoek naar technologieën
+
+# 21/11 - Coaching
+## Target Audience
+* 40 - 50
+  * Mist Quantiteit
+* Kijk naar reclame spots
+* Vergeet github zeker niet
+* Transcripts schrijven
+  * Meer poot om op te staan
+  * Hier bestaat software voor
+## Design
+* Baseer pitch op iets wat je weet
+* Technologische beleving
+  * Waarom dit?
+* Waar ga je u doelgroep bereiken?
+  * Denk aan pen verkoop
+  * Wanneer denken ze aan reizen?
+* Concept komt voor uit research niet andersom
+* Waarom moet de koffer stil zijn?
+  * Wanneer niet?
+* Vinden ze dat ze luxe verdienen
+
+
