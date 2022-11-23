@@ -59,3 +59,4 @@ Samsonite wants to influence people on how they travel with the Ibon and how the
 Erik made it clear that 'business people' are not the right group. There is already a case for this group. Don't stay within your limits and think outside the box. Truck drivers? People on the run? All interesting groups can be researched too. Erik believes it's all about the mindset.
 ### Concept
 The concept was clear and good.
+# Samsonite comes to life - Week 3
