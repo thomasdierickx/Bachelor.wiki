@@ -60,3 +60,5 @@ Erik made it clear that 'business people' are not the right group. There is alre
 ### Concept
 The concept was clear and good.
 # Samsonite comes to life - Week 3
+## Concept & thoughts
+When pitching the idea to Samsonite, they liked it a lot. 3D / AR has been making progress over the last few years and Samsonite said they didn't want to miss the opportunity. The catalog coming to life would be perfect for business fairs and social media campaigns. Their competitor Rimowa, also jumped on this and made an AR video where the movement of your hand controlled the suitcase. When your hand moves to the left, you see a case as you normally would but when moved to the right, the case unfolded and you could see all its components.
