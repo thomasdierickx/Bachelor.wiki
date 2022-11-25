@@ -64,4 +64,10 @@ Deze groep is constant bezig en loopt hier vaak gewoon voorbij. Deze groep is st
   * Wanneer niet?
 * Vinden ze dat ze luxe verdienen
 
+# 25/11 - Development
+## How possible is this concept
+* Look into development more
+* Wat wil je ermee doen?
+* Test al een aantal Demo projects
+* Werk conceptueel wat meer uit.
 
