@@ -71,3 +71,19 @@ Deze groep is constant bezig en loopt hier vaak gewoon voorbij. Deze groep is st
 * Test al een aantal Demo projects
 * Werk conceptueel wat meer uit.
 
+# 08/12 - Testing moment
+* Gebruik buttons voor interactie
+    * Klikken is onduidelijk
+* Maak de app smoother in zijn beweging
+* Communicatie niet in point ==> Grote koffer
+* Zorg voor meer feedback
+    * Meer emotie
+* Begin met onboarding
+    * Steek USP's hierin
+* Start is goed maar kan beter
+    * Zeg de voordelen
+    * Meer gevoelens
+* Ticket is goed maar slagzin moet anders (Je verkoopt precies de kleinste koffer ooit)
+
+
+
