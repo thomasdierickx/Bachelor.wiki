@@ -15,7 +15,12 @@ Instead, Samsonite will provide us with a list of emails of people who bought th
 
 And thanks to Samsonite, again, this will help our research tremendously!
 
-## Contact form
+## Contact form Owners
+The form to contact the clients of Samsonite who purchased the Ibon case is made and ready to go.
+
+- https://forms.office.com/r/Kiq0znxHDG
+
+## Contact form not owners
 The form to contact the clients of Samsonite who purchased the Ibon case is made and ready to go.
 
 - https://forms.office.com/r/Kiq0znxHDG
